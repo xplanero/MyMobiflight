@@ -1,0 +1,886 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<MobiflightConnector>
+  <outputs>
+    <config guid="14a28c97-ff5e-4ceb-a779-14e6ae1117fd">
+      <active>true</active>
+      <description>LCD_1 COM</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:1, KHz) near" UUID="554091be-7c3c-43dd-8eee-d6588927c30a" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="LcdDisplay" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" address="LcdDisplay_1">
+          <line>COM1:1!!.!!! 1##.###</line>
+          <line>COM2:1??.??? 1@@.@@@</line>
+          <line>AL_SP: ///// HDG:¡¡¡</line>
+          <line>SPD: ººº   VS: ªªªªª</line>
+        </display>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="d3e039e0-01e8-4531-ab53-e8cc2c41ce6f" placeholder="#" testvalue="1" />
+          <configref active="True" ref="f54526e3-8cfe-42dd-8e36-90b04e4462cd" placeholder="!" testvalue="1" />
+          <configref active="True" ref="b17bafc4-c5ff-4622-b8bf-fbe4fd27260e" placeholder="?" testvalue="1" />
+          <configref active="True" ref="661e22db-6d92-44d6-b9cf-43b903bb696e" placeholder="@" testvalue="1" />
+          <configref active="True" ref="94fa795b-3cf5-4c9b-9a2f-08ca65512cb2" placeholder="/" testvalue="1" />
+          <configref active="True" ref="e19a68d7-1cac-491e-abbb-81bbad1be591" placeholder="¡" testvalue="1" />
+          <configref active="True" ref="b0036174-82d1-4c8f-ba1f-a33d5ef96bd6" placeholder="º" testvalue="1" />
+          <configref active="True" ref="a32a1b6b-6819-4456-9be8-2f95f0a8ba00" placeholder="ª" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="cf28c6fe-ba5e-41ee-bcb3-8f66025a6873">
+      <active>true</active>
+      <description>LCD_1 NAV</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:1, KHz) near" UUID="554091be-7c3c-43dd-8eee-d6588927c30a" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="LcdDisplay" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" address="LcdDisplay_1">
+          <line>NAV1:@@@.@@  !!!.!!</line>
+          <line>NAV2:???.??  ###.##</line>
+          <line>AL_SP: ///// HDG:¡¡¡</line>
+          <line>SPD: ººº   VS: ªªªªª</line>
+        </display>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs>
+          <configref active="True" ref="6e5ce674-65fd-4de1-a674-4ef52d98f973" placeholder="#" testvalue="1" />
+          <configref active="True" ref="4717abf2-c98a-4d98-b49a-3534ef591551" placeholder="!" testvalue="1" />
+          <configref active="True" ref="c271bedd-9119-4bca-8c8e-45f86bc58095" placeholder="?" testvalue="1" />
+          <configref active="True" ref="bd3a8117-56c9-49b4-9d89-ee963b6604c5" placeholder="@" testvalue="1" />
+          <configref active="True" ref="94fa795b-3cf5-4c9b-9a2f-08ca65512cb2" placeholder="/" testvalue="1" />
+          <configref active="True" ref="e19a68d7-1cac-491e-abbb-81bbad1be591" placeholder="¡" testvalue="1" />
+          <configref active="True" ref="b0036174-82d1-4c8f-ba1f-a33d5ef96bd6" placeholder="º" testvalue="1" />
+          <configref active="True" ref="a32a1b6b-6819-4456-9be8-2f95f0a8ba00" placeholder="ª" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="984d04c8-aac2-41ad-8974-1b38d4968de8">
+      <active>true</active>
+      <description>LCD_2</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:1, KHz) near" UUID="554091be-7c3c-43dd-8eee-d6588927c30a" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="LcdDisplay" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" address="LcdDisplay_2">
+          <line>TXP: #!?@ [[[[[[[-]]</line>
+          <line>¿</line>
+        </display>
+        <preconditions />
+        <configrefs>
+          <configref active="True" ref="1e7407fa-3586-4f88-ba4a-92b618f24f92" placeholder="#" testvalue="1" />
+          <configref active="True" ref="83cb70da-0c21-4182-a7ec-2efb7c657f8e" placeholder="!" testvalue="1" />
+          <configref active="True" ref="94e53ba8-623e-4077-ad23-c4f2b8f28b48" placeholder="?" testvalue="1" />
+          <configref active="True" ref="d4356e84-e67b-4e09-b1e0-656089cceb89" placeholder="@" testvalue="1" />
+          <configref active="True" ref="11187359-93df-484a-8c3e-0b94739c8e73" placeholder="[" testvalue="1" />
+          <configref active="True" ref="ea882d7d-489f-487f-8ee9-6bc3a0df7175" placeholder="]" testvalue="1" />
+          <configref active="True" ref="af333551-61cc-4dd6-a5cd-ac84b60123fc" placeholder="¿" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="f54526e3-8cfe-42dd-8e36-90b04e4462cd">
+      <active>true</active>
+      <description>Com1 Active</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM ACTIVE FREQUENCY:1,KHz)" UUID="b5a95362-411e-422d-9e6e-598b8b0bdcdf" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d3e039e0-01e8-4531-ab53-e8cc2c41ce6f">
+      <active>true</active>
+      <description>Com1 Stanby</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:1,KHz)" UUID="0c6afa60-4a6e-405d-91a5-1d7ba95bfe11" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b17bafc4-c5ff-4622-b8bf-fbe4fd27260e">
+      <active>true</active>
+      <description>Com2 Active</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM ACTIVE FREQUENCY:2,KHz)" UUID="b5a95362-411e-422d-9e6e-598b8b0bdcdf" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="661e22db-6d92-44d6-b9cf-43b903bb696e">
+      <active>true</active>
+      <description>Com 2 Stanby</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:COM STANDBY FREQUENCY:2,KHz)" UUID="0c6afa60-4a6e-405d-91a5-1d7ba95bfe11" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="bd3a8117-56c9-49b4-9d89-ee963b6604c5">
+      <active>true</active>
+      <description>Nav 1 Active</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV ACTIVE FREQUENCY:1,MHz)" UUID="37a19dbf-bfc5-4193-ac3e-591772069e42" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Floor($*100)" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="4717abf2-c98a-4d98-b49a-3534ef591551">
+      <active>true</active>
+      <description>Nav 1 Stanby</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV STANDBY FREQUENCY:1,MHz)" UUID="73a2f48d-d613-4b7b-b30d-8065bc150f98" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Floor($*100)" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c271bedd-9119-4bca-8c8e-45f86bc58095">
+      <active>true</active>
+      <description>Nav 2 Active</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV ACTIVE FREQUENCY:2,MHz)" UUID="37a19dbf-bfc5-4193-ac3e-591772069e42" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Floor($*100)" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="6e5ce674-65fd-4de1-a674-4ef52d98f973">
+      <active>true</active>
+      <description>Nav 2 Stanby</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:NAV STANDBY FREQUENCY:2,MHz)" UUID="73a2f48d-d613-4b7b-b30d-8065bc150f98" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <transformation active="True" expression="Floor($*100)" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="94fa795b-3cf5-4c9b-9a2f-08ca65512cb2">
+      <active>true</active>
+      <description>Altitud SP</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT ALTITUDE LOCK VAR:1,Feet)" UUID="7ac4737f-b97d-4bbb-af35-7067a5f1c1aa" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e19a68d7-1cac-491e-abbb-81bbad1be591">
+      <active>true</active>
+      <description>HDG SP MOSCA</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT HEADING LOCK DIR,Degrees)" UUID="e47210e8-7db4-4980-9f57-b3682fb3742d" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b0036174-82d1-4c8f-ba1f-a33d5ef96bd6">
+      <active>true</active>
+      <description>Velocidad SP</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT AIRSPEED HOLD VAR,Knots)" UUID="c6348d07-b8b3-4e31-a28d-8615cf8e837e" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a32a1b6b-6819-4456-9be8-2f95f0a8ba00">
+      <active>true</active>
+      <description>VS Vertical speed SP</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:AUTOPILOT VERTICAL HOLD VAR,Feet/minute)" UUID="bc545a04-646d-41ce-a510-2c798f7dfe1d" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="1e7407fa-3586-4f88-ba4a-92b618f24f92">
+      <active>true</active>
+      <description>Transponder Miles</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="7200" />
+        <modifiers>
+          <transformation active="True" expression="Floor(($/1000)%10)" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="83cb70da-0c21-4182-a7ec-2efb7c657f8e">
+      <active>true</active>
+      <description>Transponder Centenas</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1234" />
+        <modifiers>
+          <transformation active="True" expression="Floor(($ / 100) % 10)" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="94e53ba8-623e-4077-ad23-c4f2b8f28b48">
+      <active>true</active>
+      <description>Transponder Decena</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1234" />
+        <modifiers>
+          <transformation active="True" expression="Floor(($ / 10) % 10)" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d4356e84-e67b-4e09-b1e0-656089cceb89">
+      <active>true</active>
+      <description>Transponder Unidades</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER CODE:1,number)" UUID="db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70" />
+        <test type="Float" value="1234" />
+        <modifiers>
+          <transformation active="True" expression="$ % 10" />
+        </modifiers>
+        <display type="-" serial="-" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="11187359-93df-484a-8c3e-0b94739c8e73">
+      <active>true</active>
+      <description>Transponder state</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:TRANSPONDER STATE:1,Enum)" UUID="7d54c6ef-2128-4df8-acf6-a5303fe54a8e" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="1" operand="=" ifValue="Standby" elseValue="" />
+          <comparison active="True" value="3" operand="=" ifValue="On     " elseValue="" />
+          <comparison active="True" value="4" operand="=" ifValue="Auto   " elseValue="" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="ea882d7d-489f-487f-8ee9-6bc3a0df7175">
+      <active>true</active>
+      <description>Gear position</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:GEAR POSITION:1,Enum)" UUID="e4bdfd9b-0180-44e4-a306-7080cacab6d3" />
+        <test type="Float" value="1" />
+        <modifiers>
+          <comparison active="True" value="1" operand="=" ifValue="DN" elseValue="" />
+          <comparison active="True" value="0" operand="=" ifValue="UP" elseValue="" />
+        </modifiers>
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="af333551-61cc-4dd6-a5cd-ac84b60123fc">
+      <active>true</active>
+      <description>NavComSelect</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="Variable" varType="number" varName="ComNavSel" varExpression="$" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="705a732e-0fc2-401b-9a6a-96e28386163f">
+      <active>true</active>
+      <description>QNH</description>
+      <settings msdata:InstanceType="MobiFlight.OutputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <source type="SimConnect" VarType="CODE" Value="(A:KOHLSMAN SETTING MB:1, Millibars)" UUID="61f7960a-2af8-486c-8bcc-a69900751769" />
+        <test type="Float" value="1" />
+        <modifiers />
+        <display type="-" serial="MobiFlight Mega/ SN-E34-DB9" trigger="normal" pin="" pinBrightness="255" />
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+  </outputs>
+  <inputs>
+    <config guid="75b77727-07e1-4621-bbb0-9d0f6ca0ced7">
+      <active>true</active>
+      <description>VS Velocidad vertical</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt1" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AP_PANEL_VS_HOLD)" presetId="6a81e461-5a7b-4dbf-b0b2-7cacc179df42" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e7faa0bc-ca14-4c7e-a46e-6a1672994688">
+      <active>true</active>
+      <description>VNAV Navegacion vertical</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt2" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(L:XMLVAR_VNAVButtonValue, Bool) ! (&gt;L:XMLVAR_VNAVButtonValue)" presetId="8fd3ee23-dbc3-4c88-8ed1-65941fe87cad" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d0e0928e-38de-44e2-ab9b-b2ab5002f293">
+      <active>true</active>
+      <description>FLC Cambio nivel de vuelo</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt3" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;B:AUTOPILOT_FLC_BUTTON_TOGGLE)" presetId="4d4e29f6-da3d-4c26-80b1-7c01965f1120" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="73add309-1145-40cd-954b-e5a59be4ad60">
+      <active>true</active>
+      <description>NAV Navegacion</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt4" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;H:AS1000_MFD_NAV_Push)" presetId="73a42284-3e82-448b-b88a-c2564e3c12dc" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AP_NAV1_HOLD)" presetId="f30c47e4-2437-4d74-8b67-db2d8df30991" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="f489a786-931a-4f95-a726-b5d263e070a0">
+      <active>true</active>
+      <description>HDG Rumbo</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt5" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AP_PANEL_HEADING_HOLD)" presetId="f691db1e-ac97-459a-959e-95ce00786d52" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="79f652ab-27e2-469f-87ca-7c57a66347f4">
+      <active>true</active>
+      <description>APPR Aproximacion</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt6" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(A:AUTOPILOT APPROACH HOLD, Bool) (A:AUTOPILOT GLIDESLOPE HOLD, Bool) ! and if{ (&gt;K:AP_APR_HOLD) } (&gt;K:AP_APR_HOLD) " presetId="5d3bdf8a-0c61-45a7-b84c-10f0d6329804" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="545e8341-01da-45c0-bb78-63e693f385b8">
+      <active>true</active>
+      <description>ALT Altitud</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt7" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="(&gt;K:AP_ALT_HOLD) " presetId="341abbe1-e36e-46cc-9d49-dc22ee126b6b" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AP_ALT_HOLD) " presetId="341abbe1-e36e-46cc-9d49-dc22ee126b6b" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b2b5831d-256e-41a3-a03a-2fc0b30d78a9">
+      <active>true</active>
+      <description>COM_1_SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt8" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:COM_STBY_RADIO_SWAP)" presetId="f4321b1a-2b1b-48ef-b9eb-75f4ffd762ac" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d382feb8-dee1-4db8-9759-a7ad728f7a17">
+      <active>true</active>
+      <description>TOGA</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt9" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AUTO_THROTTLE_TO_GA)" presetId="78ec11af-f73e-4bac-8b5a-d135ea88b3e0" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="38d42cdc-81b3-4fa8-8f8f-3dbe4d1df7f5">
+      <active>true</active>
+      <description>AUTOTROTTLE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt10" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AUTO_THROTTLE_ARM)" presetId="9e77f053-d0a8-44d4-a274-c12cd37a6076" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="aa01d3df-ab62-4d6c-91b6-634080925e92">
+      <active>true</active>
+      <description>AP Auto pilot</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt11" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(A:AUTOPILOT DISENGAGED, Bool) ! if{ (&gt;K:AP_MASTER) (A:AUTOPILOT MASTER, Bool) if{ (A:AUTOPILOT FLIGHT DIRECTOR ACTIVE, Bool) ! if{ 1 (&gt;K:TOGGLE_FLIGHT_DIRECTOR) } } (A:AUTOPILOT MASTER, bool) ! if{ (H:Generic_Autopilot_Manual_Off) } }" presetId="e5605467-2fef-40da-aacc-acc07561a8db" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="fdd26cf5-b9e7-4880-94f8-e432a3e83698">
+      <active>true</active>
+      <description>FD FLIGHT DIRECTOR</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt12" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="1 (&gt;K:TOGGLE_FLIGHT_DIRECTOR)" presetId="f44c4d7f-84e8-414e-a835-866f45b9adde" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="96dcfc10-b9f1-48af-933a-516aa0a9794f">
+      <active>true</active>
+      <description>BANK</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt13" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(A:AUTOPILOT MAX BANK ID, number) 1 == if{ 0 } els{ 1 }&#xA;(&gt;K:AP_MAX_BANK_SET)" presetId="d116366e-3353-48db-ba6a-292a31c8cee2" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a187e7dd-e129-466b-b4b3-f754d1f0776b">
+      <active>true</active>
+      <description>BC BACK COURSE</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt14" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:AP_BC_HOLD)" presetId="6e29a887-cb7e-423b-b17a-ea7d0c9004e4" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e1f459ee-c680-49f0-a692-62043027a897">
+      <active>true</active>
+      <description>COM_2_SWAP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt16" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_SWAP)" presetId="b4d05ce0-0005-427a-b698-45c28cde0a18" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="25bdebba-67ac-4db1-91df-4c69cfba0ede">
+      <active>true</active>
+      <description>Bajar Vertical Speed</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt17" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="100" type="MSFS2020CustomInputAction" command="1 (A:AUTOPILOT VERTICAL HOLD VAR:1, feet per minute) 100  - (&gt;K:2:AP_VS_VAR_SET_ENGLISH) " presetId="b0cf1afe-a010-48cd-a461-f1cb28b81984" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="d6e210cd-a1e3-4d7a-b50c-1bc683d83a4e">
+      <active>true</active>
+      <description>TREN UP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt18" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="0 (&gt;K:GEAR_SET) 0 (&gt;L:LANDING_GEAR_Gear)" presetId="bd8b646b-4113-4f43-bf2b-b6a3a194dea3" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="e949a61a-1543-4ba6-961a-ab82fe1f0046">
+      <active>true</active>
+      <description>FLAPS UP</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt19" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:FLAPS_DECR)" presetId="9415a1f7-8a3c-40d2-8f05-6c49a24f57bd" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="cc86a438-053e-4edf-a6a8-72c2544c516f">
+      <active>true</active>
+      <description>TXPONDER ON</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt20" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="3 (&gt;A:TRANSPONDER STATE:1, Enum)" presetId="f93b81d9-73f3-4734-a9b6-08f9684f179b" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a9dc9d91-c21f-4edf-83bd-81ff3b4d1821">
+      <active>true</active>
+      <description>SPEED AUTO</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt22" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="0 (&gt;L:XMLVAR_SpeedIsManuallySet)" presetId="cce7ef5e-ff3b-4ac3-90ea-155323ae0f3e" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="419705c4-ea06-401a-9eb6-09d776374aa2">
+      <active>true</active>
+      <description>SPEED MAN</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt23" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="1 (&gt;L:XMLVAR_SpeedIsManuallySet)" presetId="f98c4165-2e12-42a7-b491-176fb6749761" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="07c2cad9-7821-4469-89f0-910cbd536191">
+      <active>true</active>
+      <description>ALTITUD_100_1000</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt24" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="100 1000 (L:XMLVAR_Autopilot_Altitude_Increment) 100 != ? (&gt;L:XMLVAR_Autopilot_Altitude_Increment)" presetId="182d72f8-0d39-471d-8f63-a20ffdc3d478" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="20ed4414-eae1-43bd-a875-e8d22e182b9f">
+      <active>true</active>
+      <description>Subir Vertical Speed</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt25" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="100" type="MSFS2020CustomInputAction" command="1 (A:AUTOPILOT VERTICAL HOLD VAR:1, feet per minute) 100 + (&gt;K:2:AP_VS_VAR_SET_ENGLISH) " presetId="a94e5181-21b8-4312-a257-3f2d9b43168b" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="269f511a-3761-4b8e-ba41-572b02463688">
+      <active>true</active>
+      <description>TREN DOWN</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt26" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="1 (&gt;K:GEAR_SET) 1 (&gt;L:LANDING_GEAR_Gear)" presetId="b4980fb1-c8a7-44e3-8280-044dcbb9b606" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="83f0ee3a-1205-4d8a-96ff-1631e115edf5">
+      <active>true</active>
+      <description>FLAPS DOWN</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt27" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;K:FLAPS_INCR)" presetId="e624c562-179c-4b0e-87f4-08ff26066251" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="bf2b47bd-7657-4e82-a9f4-6da56aab2e55">
+      <active>true</active>
+      <description>TXPONDER OFF</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt28" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="1 (&gt;A:TRANSPONDER STATE:1, Enum)" presetId="6bb83f0e-6466-4cc1-9f3d-26c205a340a5" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="a5ad17d8-95c3-44d7-8dee-4b01c5bbd99c">
+      <active>true</active>
+      <description>Parking Break</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt29" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="FsuipcOffsetInputAction">
+            <source type="FSUIPC" offset="0xAAAA" offsetType="Integer" size="1" mask="0x00FF" bcdMode="False" inputValue="" />
+          </onPress>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(&gt;B:LANDING_PARKING_BRAKE_TOGGLE)" presetId="d958cb3b-4e01-412d-b75a-cd5f9d89539a" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="b1a92544-dd65-49d5-8aaa-348872bcd8a4">
+      <active>true</active>
+      <description>QNH SYNC</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt30" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="3 (&gt;K:BAROMETRIC)" presetId="65d09a7d-2983-429b-a701-d97245a67139" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="c13998dc-04f9-480e-af55-c25c34363d68">
+      <active>true</active>
+      <description>QNH STD</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt31" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="FsuipcOffsetInputAction">
+            <source type="FSUIPC" offset="0x0330" offsetType="Integer" size="2" mask="0xFFFF" bcdMode="False" inputValue="1013*16" />
+          </onPress>
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(L:XMLVAR_Baro1_ForcedToSTD) 0 == if{ (A:KOHLSMAN SETTING HG,mbar) 16 * (&gt;L:XMLVAR_Baro1_SavedPressure) 1 (&gt;L:XMLVAR_Baro1_ForcedToSTD) } els{ 0 (&gt;L:XMLVAR_Baro1_ForcedToSTD) }&#xA;" presetId="6de264dc-11fc-488c-950e-ff10d1104fac" />
+        </button>
+        <preconditions />
+        <configrefs>
+          <configref active="True" ref="705a732e-0fc2-401b-9a6a-96e28386163f" placeholder="#" testvalue="1" />
+        </configrefs>
+      </settings>
+    </config>
+    <config guid="d2d21c3b-e37a-4a91-b1aa-11d98d55e232">
+      <active>true</active>
+      <description>Sincronizar HDG</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt32" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onPress type="MSFS2020CustomInputAction" command="" presetId="-" />
+          <onHold holdDelay="50" repeatDelay="0" type="MSFS2020CustomInputAction" command="(A:HEADING INDICATOR, degrees) (&gt;K:HEADING_BUG_SET)" presetId="cd445f2a-c26a-4e6f-9248-ea4eda07580f" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="3c962ba9-b2ab-4ec4-9316-3a5eb250c709">
+      <active>true</active>
+      <description>COM_1_Khz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM1_Khz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_FRACT_DEC)" presetId="04725cc3-7346-4f5d-ad89-c1ffaaa6e978" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_FRACT_INC)" presetId="6b78a3e2-e3dc-411b-bb2d-224b011a2644" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="8da6ed8b-d962-48f3-b6ae-785431253e99">
+      <active>true</active>
+      <description>NAV_1_Khz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM1_Khz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_FRACT_DEC)" presetId="f92f319c-75e2-471e-845a-764540c65040" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_FRACT_INC)" presetId="91d424e5-4d6a-48a0-a435-153331c604b3" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="542bb847-3528-4a7e-a425-e9f9c728b93a">
+      <active>true</active>
+      <description>COM_1_Mhz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM1_Mhz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_WHOLE_DEC)" presetId="2d12fe2c-7034-4b03-8949-1fbdc01363cb" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM_RADIO_WHOLE_INC)" presetId="25f5e7a0-b111-42c5-aa1e-4cd9eff3b361" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="50d1af22-7df7-4d20-be1b-664cc6f123f0">
+      <active>true</active>
+      <description>NAV_1_Mhz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM1_Mhz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_FRACT_DEC)" presetId="f92f319c-75e2-471e-845a-764540c65040" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV1_RADIO_WHOLE_INC)" presetId="1ae481bc-bea6-4f58-a683-01c9d0c38e32" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="35b8774f-34b0-4829-9e54-ca198212c32c">
+      <active>true</active>
+      <description>COM_2_Khz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM2_Khz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_FRACT_DEC)" presetId="de76b2e3-c555-499f-a2fd-f3c5d3461c68" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_FRACT_INC)" presetId="0f6c89b5-398e-4d88-9332-f2c855d7690b" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="5ab38d35-719b-451a-abdb-1ad2e0f1dc59">
+      <active>true</active>
+      <description>NAV_2_Khz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM2_Khz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_FRACT_DEC)" presetId="c9709caa-0465-4079-9291-703f5adb7451" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_FRACT_INC)" presetId="64b2ce51-c983-4ae8-8145-4a74c2fbf038" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="99bb5d5a-4b04-4755-9090-d5cd068fa811">
+      <active>true</active>
+      <description>COM_2_Mhz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM2_Mhz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_WHOLE_DEC)" presetId="9e748e8d-2ee3-47fc-9253-dac2452f8cbe" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:COM2_RADIO_WHOLE_INC)" presetId="d749b8a9-7fdd-4f7d-91b4-3b0eeac53ced" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="0" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="0efee510-5c6f-42f5-a207-05fe22eefc85">
+      <active>true</active>
+      <description>NAV_2_Mhz</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="COM2_Mhz" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_WHOLE_DEC)" presetId="f777e5bf-89b0-4964-ab23-c11870a37d6e" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:NAV2_RADIO_WHOLE_INC)" presetId="ae7a3671-788b-48c9-b6d9-de10b2a624c7" />
+          <onRightFast />
+        </encoder>
+        <preconditions>
+          <precondition type="variable" active="true" ref="ComNavSel" operand="=" value="1" logic="and" />
+        </preconditions>
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="40fff7cf-a26b-4d8f-8d52-40f02e08e3a0">
+      <active>true</active>
+      <description>Altitud piloto automatico</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="ALTITUD_AP" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="40008 (&gt;K:ROTOR_BRAKE)" presetId="f6e2845b-d2a3-4951-9cd5-3b10320a8963" />
+          <onLeftFast type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 1000 - (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="7f5c33b5-7347-4a93-b03a-04b9f49761aa" />
+          <onRight type="MSFS2020CustomInputAction" command="40007 (&gt;K:ROTOR_BRAKE)" presetId="a12bd788-a7ad-40fb-a29d-0441ba0ae8bd" />
+          <onRightFast type="MSFS2020CustomInputAction" command=" (A:AUTOPILOT ALTITUDE LOCK VAR, feet) 1000 + (&gt;K:AP_ALT_VAR_SET_ENGLISH) (&gt;H:AP_KNOB_Up)" presetId="6c3a4bf7-2c59-47c1-9e81-a38bd1f29916" />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="44ef4cd0-0cd7-488a-bc8a-5ca83b0a3ed2">
+      <active>true</active>
+      <description>SP VELOCIDAD</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="SPD_MAN_SP" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(L:XMLVAR_SpeedIsManuallySet) if{  &#xA; (A:AUTOPILOT MANAGED SPEED IN MACH, Bool) if{ &#xA;  1 (A:AUTOPILOT MACH HOLD VAR:1, mach) 0.01 - 100 * (&gt;K:2:AP_MACH_VAR_SET) &#xA; } els{ &#xA;  1 (A:AUTOPILOT AIRSPEED HOLD VAR:1, knots) 1 - 0 max (&gt;K:2:AP_SPD_VAR_SET) &#xA; } " presetId="2f32d3a2-2884-4624-a25c-1ac999793c21" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(L:XMLVAR_SpeedIsManuallySet) if{  &#xA; (A:AUTOPILOT MANAGED SPEED IN MACH, Bool) if{ &#xA;  1 (A:AUTOPILOT MACH HOLD VAR:1, mach) 0.01 + 100 * (&gt;K:2:AP_MACH_VAR_SET) &#xA; } els{ &#xA;  1 (A:AUTOPILOT AIRSPEED HOLD VAR:1, knots) 1 + 0 max (&gt;K:2:AP_SPD_VAR_SET) &#xA; } " presetId="a38ee623-2bbf-4254-bcc1-088c4c6586af" />
+          <onRightFast />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="bfb631c7-2928-4b69-b0ef-d8f0c9df0e81">
+      <active>true</active>
+      <description>HDG Encoder</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="HDG_AP" type="Encoder" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <encoder>
+          <onLeft type="MSFS2020CustomInputAction" command="(&gt;K:HEADING_BUG_DEC)" presetId="cab52499-c789-4249-bc21-31f920d4e604" />
+          <onLeftFast />
+          <onRight type="MSFS2020CustomInputAction" command="(&gt;K:HEADING_BUG_INC)" presetId="debca2cf-3a15-40f0-b839-3e1e153cd0f4" />
+          <onRightFast />
+        </encoder>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+    <config guid="15043d38-14db-4825-836e-35246230a3d2">
+      <active>true</active>
+      <description>NAV - COM select</description>
+      <settings msdata:InstanceType="MobiFlight.InputConfigItem, MFConnector, Version=10.5.3.0, Culture=neutral, PublicKeyToken=null" serial="MobiFlight Mega/ SN-E34-DB9" name="Butt15" type="Button" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <button>
+          <onHold holdDelay="50" repeatDelay="0" type="VariableInputAction" varType="number" varName="ComNavSel" varExpression="if($=0,1,0)" />
+        </button>
+        <preconditions />
+        <configrefs />
+      </settings>
+    </config>
+  </inputs>
+</MobiflightConnector>

@@ -1,0 +1,2463 @@
+{
+  "Name": "PMDG73x",
+  "ConfigFiles": [
+    {
+      "Label": "737_800",
+      "FileName": "C:\\Users\\tcaro\\OneDrive\\Documentos\\MFC_2020\\737_800.mcc",
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "554091be-7c3c-43dd-8eee-d6588927c30a",
+              "Value": "(A:COM STANDBY FREQUENCY:1, KHz) near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "Device": {
+            "Name": "LcdDisplay_1",
+            "Address": "LcdDisplay_1",
+            "Lines": [
+              "      ACTIVE   STBY",
+              "COM1:1!!.!!! 1##.###",
+              "",
+              "COM2:1??.??? 1@@.@@@"
+            ],
+            "Type": "LcdDisplay"
+          },
+          "DeviceType": "LcdDisplay",
+          "DeviceName": "LcdDisplay_1",
+          "GUID": "594976b6-f273-480b-902c-9eebfdc3bc81",
+          "Active": true,
+          "Name": "LCD_1 COM",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "or",
+              "Active": true
+            }
+          ],
+          "ConfigRefs": [
+            {
+              "Active": true,
+              "Ref": "d3e039e0-01e8-4531-ab53-e8cc2c41ce6f",
+              "Placeholder": "#",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "f54526e3-8cfe-42dd-8e36-90b04e4462cd",
+              "Placeholder": "!",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "b17bafc4-c5ff-4622-b8bf-fbe4fd27260e",
+              "Placeholder": "?",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "661e22db-6d92-44d6-b9cf-43b903bb696e",
+              "Placeholder": "@",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "bd3a8117-56c9-49b4-9d89-ee963b6604c5",
+              "Placeholder": "a",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "4717abf2-c98a-4d98-b49a-3534ef591551",
+              "Placeholder": "b",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "c271bedd-9119-4bca-8c8e-45f86bc58095",
+              "Placeholder": "c",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "6e5ce674-65fd-4de1-a674-4ef52d98f973",
+              "Placeholder": "d",
+              "TestValue": "1"
+            }
+          ],
+          "RawValue": "124850",
+          "Value": "124850",
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "554091be-7c3c-43dd-8eee-d6588927c30a",
+              "Value": "(A:COM STANDBY FREQUENCY:1, KHz) near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "Device": {
+            "Name": "LcdDisplay_1",
+            "Address": "LcdDisplay_1",
+            "Lines": [
+              "      ACTIVE  STBY",
+              "NAV1:aaa.aa0 bbb.bb0",
+              "",
+              "NAV2:ccc.cc0 ddd.dd0"
+            ],
+            "Type": "LcdDisplay"
+          },
+          "DeviceType": "LcdDisplay",
+          "DeviceName": "LcdDisplay_1",
+          "GUID": "24dc5a41-72bc-45b2-aa6f-dbe97f88dee4",
+          "Active": true,
+          "Name": "LCD_1 NAV",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "ConfigRefs": [
+            {
+              "Active": true,
+              "Ref": "d3e039e0-01e8-4531-ab53-e8cc2c41ce6f",
+              "Placeholder": "#",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "f54526e3-8cfe-42dd-8e36-90b04e4462cd",
+              "Placeholder": "!",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "b17bafc4-c5ff-4622-b8bf-fbe4fd27260e",
+              "Placeholder": "?",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "661e22db-6d92-44d6-b9cf-43b903bb696e",
+              "Placeholder": "@",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "bd3a8117-56c9-49b4-9d89-ee963b6604c5",
+              "Placeholder": "a",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "4717abf2-c98a-4d98-b49a-3534ef591551",
+              "Placeholder": "b",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "c271bedd-9119-4bca-8c8e-45f86bc58095",
+              "Placeholder": "c",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "6e5ce674-65fd-4de1-a674-4ef52d98f973",
+              "Placeholder": "d",
+              "TestValue": "1"
+            }
+          ],
+          "RawValue": "124850",
+          "Value": "124850",
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "554091be-7c3c-43dd-8eee-d6588927c30a",
+              "Value": "(A:COM STANDBY FREQUENCY:1, KHz) near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "Device": {
+            "Name": "LcdDisplay_1",
+            "Address": "LcdDisplay_1",
+            "Lines": [
+              "COM1:1!!.!!! 1##.###",
+              "COM2:1??.??? 1@@.@@@",
+              "NAV1:aaa.aa0 bbb.bb0",
+              "NAV2:ccc.cc0 ddd.dd0"
+            ],
+            "Type": "LcdDisplay"
+          },
+          "DeviceType": "LcdDisplay",
+          "DeviceName": "LcdDisplay_1",
+          "GUID": "14a28c97-ff5e-4ceb-a779-14e6ae1117fd",
+          "Active": true,
+          "Name": "LCD_1 COM / NAV",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "ConfigRefs": [
+            {
+              "Active": true,
+              "Ref": "d3e039e0-01e8-4531-ab53-e8cc2c41ce6f",
+              "Placeholder": "#",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "f54526e3-8cfe-42dd-8e36-90b04e4462cd",
+              "Placeholder": "!",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "b17bafc4-c5ff-4622-b8bf-fbe4fd27260e",
+              "Placeholder": "?",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "661e22db-6d92-44d6-b9cf-43b903bb696e",
+              "Placeholder": "@",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "bd3a8117-56c9-49b4-9d89-ee963b6604c5",
+              "Placeholder": "a",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "4717abf2-c98a-4d98-b49a-3534ef591551",
+              "Placeholder": "b",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "c271bedd-9119-4bca-8c8e-45f86bc58095",
+              "Placeholder": "c",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "6e5ce674-65fd-4de1-a674-4ef52d98f973",
+              "Placeholder": "d",
+              "TestValue": "1"
+            }
+          ],
+          "RawValue": "124850",
+          "Value": "124850"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "554091be-7c3c-43dd-8eee-d6588927c30a",
+              "Value": "(A:COM STANDBY FREQUENCY:1, KHz) near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 0.0,
+            "String": null
+          },
+          "Device": {
+            "Name": "LcdDisplay_2",
+            "Address": "LcdDisplay_2",
+            "Lines": [
+              "TXP: #!?@ [[[[[[[-]]",
+              "aaa",
+              "",
+              "bbbbbbbb"
+            ],
+            "Type": "LcdDisplay"
+          },
+          "DeviceType": "LcdDisplay",
+          "DeviceName": "LcdDisplay_2",
+          "GUID": "984d04c8-aac2-41ad-8974-1b38d4968de8",
+          "Active": true,
+          "Name": "LCD_2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "ConfigRefs": [
+            {
+              "Active": true,
+              "Ref": "1e7407fa-3586-4f88-ba4a-92b618f24f92",
+              "Placeholder": "#",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "83cb70da-0c21-4182-a7ec-2efb7c657f8e",
+              "Placeholder": "!",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "94e53ba8-623e-4077-ad23-c4f2b8f28b48",
+              "Placeholder": "?",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "d4356e84-e67b-4e09-b1e0-656089cceb89",
+              "Placeholder": "@",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "11187359-93df-484a-8c3e-0b94739c8e73",
+              "Placeholder": "[",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "ea882d7d-489f-487f-8ee9-6bc3a0df7175",
+              "Placeholder": "]",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "af333551-61cc-4dd6-a5cd-ac84b60123fc",
+              "Placeholder": "a",
+              "TestValue": "1"
+            },
+            {
+              "Active": true,
+              "Ref": "77b506d6-3f63-485c-a39f-6a44c109e683",
+              "Placeholder": "b",
+              "TestValue": "1"
+            }
+          ],
+          "RawValue": "124850",
+          "Value": "124850"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b5a95362-411e-422d-9e6e-598b8b0bdcdf",
+              "Value": "(A:COM ACTIVE FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "f54526e3-8cfe-42dd-8e36-90b04e4462cd",
+          "Active": true,
+          "Name": "Com1 Active",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "122800",
+          "Value": "122800"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "Value": "(A:COM STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "d3e039e0-01e8-4531-ab53-e8cc2c41ce6f",
+          "Active": true,
+          "Name": "Com1 Stanby",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "124850",
+          "Value": "124850"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b5a95362-411e-422d-9e6e-598b8b0bdcdf",
+              "Value": "(A:COM ACTIVE FREQUENCY:2,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "b17bafc4-c5ff-4622-b8bf-fbe4fd27260e",
+          "Active": true,
+          "Name": "Com2 Active",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "124850",
+          "Value": "124850"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "Value": "(A:COM STANDBY FREQUENCY:2,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "661e22db-6d92-44d6-b9cf-43b903bb696e",
+          "Active": true,
+          "Name": "Com 2 Stanby",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "124850",
+          "Value": "124850"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "37a19dbf-bfc5-4193-ac3e-591772069e42",
+              "Value": "(A:NAV ACTIVE FREQUENCY:1,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "bd3a8117-56c9-49b4-9d89-ee963b6604c5",
+          "Active": true,
+          "Name": "Nav 1 Active",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($*100,0)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "109.90000152587891",
+          "Value": "10990"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "Value": "(A:NAV STANDBY FREQUENCY:1,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "4717abf2-c98a-4d98-b49a-3534ef591551",
+          "Active": true,
+          "Name": "Nav 1 Stanby",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($*100,0)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "110.5",
+          "Value": "11050"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "37a19dbf-bfc5-4193-ac3e-591772069e42",
+              "Value": "(A:NAV ACTIVE FREQUENCY:2,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "c271bedd-9119-4bca-8c8e-45f86bc58095",
+          "Active": true,
+          "Name": "Nav 2 Active",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($*100,0)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "109.90000152587891",
+          "Value": "10990"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "Value": "(A:NAV STANDBY FREQUENCY:2,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "6e5ce674-65fd-4de1-a674-4ef52d98f973",
+          "Active": true,
+          "Name": "Nav 2 Stanby",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($*100,0)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "110.5",
+          "Value": "11050"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "c6348d07-b8b3-4e31-a28d-8615cf8e837e",
+              "Value": "(A:AUTOPILOT AIRSPEED HOLD VAR,Knots)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "b0036174-82d1-4c8f-ba1f-a33d5ef96bd6",
+          "Active": true,
+          "Name": "Velocidad SP",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "0",
+          "Value": "0"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 7200.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "1e7407fa-3586-4f88-ba4a-92b618f24f92",
+          "Active": true,
+          "Name": "Transponder Miles",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Floor((if($==0,0,$)/1000)%10)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "2300",
+          "Value": "2"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1234.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "83cb70da-0c21-4182-a7ec-2efb7c657f8e",
+          "Active": true,
+          "Name": "Transponder Centenas",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Floor((if($==0,0,$)/100)%10)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "2300",
+          "Value": "3"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1234.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "94e53ba8-623e-4077-ad23-c4f2b8f28b48",
+          "Active": true,
+          "Name": "Transponder Decena",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Floor((if($==0,0,$)/10)%10)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "2300",
+          "Value": "0"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1234.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "d4356e84-e67b-4e09-b1e0-656089cceb89",
+          "Active": true,
+          "Name": "Transponder Unidades",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Floor((if($==0,0,$))%10)",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "2300",
+          "Value": "0"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "7d54c6ef-2128-4df8-acf6-a5303fe54a8e",
+              "Value": "(A:TRANSPONDER STATE:1,Enum)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "11187359-93df-484a-8c3e-0b94739c8e73",
+          "Active": true,
+          "Name": "Transponder state",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "Standby",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "3",
+                "IfValue": "On     ",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "4",
+                "IfValue": "Auto   ",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "1",
+          "Value": "Standby"
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "e4bdfd9b-0180-44e4-a306-7080cacab6d3",
+              "Value": "(A:GEAR POSITION:1,Enum)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "ea882d7d-489f-487f-8ee9-6bc3a0df7175",
+          "Active": true,
+          "Name": "Gear position",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "DN",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "UP",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "1",
+          "Value": "DN"
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "ComNavSel",
+              "Number": 0.0,
+              "Text": "",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "af333551-61cc-4dd6-a5cd-ac84b60123fc",
+          "Active": true,
+          "Name": "NavComSelect",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "COM",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "NAV",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "2",
+                "IfValue": "TXP",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "3",
+                "IfValue": "CAB",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "2",
+          "Value": "TXP"
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:COM_STBY_RADIO_SWAP)",
+              "PresetId": "f4321b1a-2b1b-48ef-b9eb-75f4ffd762ac"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt8",
+          "GUID": "b2b5831d-256e-41a3-a03a-2fc0b30d78a9",
+          "Active": true,
+          "Name": "COM_1_SWAP",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "RawValue": "RELEASE",
+          "Value": " ",
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV1_RADIO_SWAP)",
+              "PresetId": "72e5dd2a-4e9d-4d61-940a-e523202f8dd0"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt8",
+          "GUID": "20eaef1e-2efb-4849-9259-a6401e3b1433",
+          "Active": true,
+          "Name": "NAV_1_SWAP",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:COM2_RADIO_SWAP)",
+              "PresetId": "b4d05ce0-0005-427a-b698-45c28cde0a18"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt16",
+          "GUID": "e1f459ee-c680-49f0-a692-62043027a897",
+          "Active": true,
+          "Name": "COM_2_SWAP",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "RawValue": "RELEASE",
+          "Value": " ",
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV2_RADIO_SWAP)",
+              "PresetId": "63711aad-e826-4be2-8ee6-b8af7ba92dd8"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt16",
+          "GUID": "95795ab5-33ce-4b69-a47f-9eb8212593ba",
+          "Active": true,
+          "Name": "NAV_2_SWAP",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "button": {
+            "onPress": null,
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "1 '70931' (>F:KeyEvent)",
+              "PresetId": "e335732a-330c-4364-981d-d1229d26b980"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt20",
+          "GUID": "cc86a438-053e-4edf-a6a8-72c2544c516f",
+          "Active": true,
+          "Name": "TXPONDER ON",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "43801 (>K:ROTOR_BRAKE)",
+              "PresetId": "23ff34f6-e1fe-4ed4-9c0e-60b0f6a4ac65"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt25",
+          "GUID": "bb55f315-54d5-452d-8fc0-0b7dc28e1cc1",
+          "Active": true,
+          "Name": "MASTER CAUTION BUTTON",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": null,
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "0 '70931' (>F:KeyEvent)",
+              "PresetId": "341cc3bc-d56c-42b7-8aec-fb1f461c4c82"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt28",
+          "GUID": "bf2b47bd-7657-4e82-a9f4-6da56aab2e55",
+          "Active": true,
+          "Name": "TXPONDER OFF",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": null,
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:PARKING_BRAKES)",
+              "PresetId": "ea8665ab-5eae-4bb2-a8c3-205cdbf00119"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt29",
+          "GUID": "a5ad17d8-95c3-44d7-8dee-4b01c5bbd99c",
+          "Active": true,
+          "Name": "Parking Break",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": null,
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "3 (>K:BAROMETRIC)",
+              "PresetId": "65d09a7d-2983-429b-a701-d97245a67139"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt30",
+          "GUID": "b1a92544-dd65-49d5-8aaa-348872bcd8a4",
+          "Active": true,
+          "Name": "QNH SYNC",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "36701 (>K:ROTOR_BRAKE)",
+              "PresetId": "e6c426fc-6662-438d-8b36-5f12191237d7"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt31",
+          "GUID": "c13998dc-04f9-480e-af55-c25c34363d68",
+          "Active": true,
+          "Name": "QNH STD",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "",
+              "PresetId": "-"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(A:HEADING INDICATOR, degrees) (>K:HEADING_BUG_SET)",
+              "PresetId": "cd445f2a-c26a-4e6f-9248-ea4eda07580f"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt32",
+          "GUID": "d2d21c3b-e37a-4a91-b1aa-11d98d55e232",
+          "Active": true,
+          "Name": "Sincronizar HDG",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "72708 (>K:ROTOR_BRAKE)",
+              "PresetId": "eb54767f-443e-48dc-ba22-a87065a5cb6c"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "72707 (>K:ROTOR_BRAKE)",
+              "PresetId": "b2eb3ec9-81bb-4795-9124-9b0f6fc30fe5"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder1",
+          "GUID": "3c962ba9-b2ab-4ec4-9316-3a5eb250c709",
+          "Active": true,
+          "Name": "COM_1_Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV1_RADIO_FRACT_DEC)",
+              "PresetId": "f92f319c-75e2-471e-845a-764540c65040"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV1_RADIO_FRACT_INC)",
+              "PresetId": "91d424e5-4d6a-48a0-a435-153331c604b3"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder1",
+          "GUID": "8da6ed8b-d962-48f3-b6ae-785431253e99",
+          "Active": true,
+          "Name": "NAV_1_Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "72608 (>K:ROTOR_BRAKE)",
+              "PresetId": "2b768c1c-6ee0-43b7-a6f0-0cbd8fef7dd5"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "72607 (>K:ROTOR_BRAKE)",
+              "PresetId": "9b378ad3-080d-41d4-ae29-7c711cb998ad"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder2",
+          "GUID": "542bb847-3528-4a7e-a425-e9f9c728b93a",
+          "Active": true,
+          "Name": "COM_1_Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV1_RADIO_WHOLE_DEC)",
+              "PresetId": "bcb45f55-c67a-44b9-a951-096e450ccec7"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV1_RADIO_WHOLE_INC)",
+              "PresetId": "1ae481bc-bea6-4f58-a683-01c9d0c38e32"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder2",
+          "GUID": "50d1af22-7df7-4d20-be1b-664cc6f123f0",
+          "Active": true,
+          "Name": "NAV_1_Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "84308 (>K:ROTOR_BRAKE)",
+              "PresetId": "4f1ff70e-9db2-4897-8661-5db00d8109ae"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "84307 (>K:ROTOR_BRAKE)",
+              "PresetId": "5e9dfee4-6aaf-4aab-85a5-26912e54b0bf"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder3",
+          "GUID": "35b8774f-34b0-4829-9e54-ca198212c32c",
+          "Active": true,
+          "Name": "COM_2_Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV2_RADIO_FRACT_DEC)",
+              "PresetId": "c9709caa-0465-4079-9291-703f5adb7451"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV2_RADIO_FRACT_INC)",
+              "PresetId": "64b2ce51-c983-4ae8-8145-4a74c2fbf038"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder3",
+          "GUID": "5ab38d35-719b-451a-abdb-1ad2e0f1dc59",
+          "Active": true,
+          "Name": "NAV_2_Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80408 (>K:ROTOR_BRAKE)",
+              "PresetId": "2a32d18c-ab33-4563-95dc-aea28df82105"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80407 (>K:ROTOR_BRAKE)",
+              "PresetId": "18c9238e-546d-44dc-9621-fde951212383"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder1",
+          "GUID": "19fe8aac-e38c-4841-9d53-85b9be4b6e11",
+          "Active": true,
+          "Name": "Transponder MILES",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "RawValue": "LEFT",
+          "Value": " "
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80508 (>K:ROTOR_BRAKE)",
+              "PresetId": "1ecf2c49-0cee-4bd0-8540-eb05bae5bb66"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80507 (>K:ROTOR_BRAKE)",
+              "PresetId": "f689f223-9fa5-4c1b-8866-bac231fa96a4"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder3",
+          "GUID": "5d9e2f9f-d359-4ddc-988e-3247c7b8dfbe",
+          "Active": true,
+          "Name": "Transponder CENTENAS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "RawValue": "LEFT",
+          "Value": " "
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80808 (>K:ROTOR_BRAKE)",
+              "PresetId": "875ffe37-4a8c-4d08-807d-aa53228fd078"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80807 (>K:ROTOR_BRAKE)",
+              "PresetId": "c16ee78c-697d-4de4-8a9e-c6d473d85260"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder5",
+          "GUID": "3542fdc9-6281-45ef-a85d-4505b7e423a3",
+          "Active": true,
+          "Name": "Transponder DECENAS",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "or",
+              "Active": true
+            }
+          ],
+          "RawValue": "LEFT",
+          "Value": " "
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80708 (>K:ROTOR_BRAKE)",
+              "PresetId": "edf46d1c-438d-4219-b3b5-cde2bbc5898b"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "80707 (>K:ROTOR_BRAKE)",
+              "PresetId": "7c60e33f-0b94-4103-ab53-44bd713b76ea"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder7",
+          "GUID": "611c8df0-b734-4454-9c32-44e1ff3ea339",
+          "Active": true,
+          "Name": "Transponder UNIDADES",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "or",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "84208 (>K:ROTOR_BRAKE)",
+              "PresetId": "05130fa0-2df3-41f9-b023-021a0d3013b8"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "84207 (>K:ROTOR_BRAKE)",
+              "PresetId": "1ef0daa7-80ea-4311-b81c-6c7fd1ac1e51"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder4",
+          "GUID": "99bb5d5a-4b04-4755-9090-d5cd068fa811",
+          "Active": true,
+          "Name": "COM_2_Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV2_RADIO_WHOLE_DEC)",
+              "PresetId": "f777e5bf-89b0-4964-ab23-c11870a37d6e"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "(>K:NAV2_RADIO_WHOLE_INC)",
+              "PresetId": "ae7a3671-788b-48c9-b6d9-de10b2a624c7"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder4",
+          "GUID": "0efee510-5c6f-42f5-a207-05fe22eefc85",
+          "Active": true,
+          "Name": "NAV_2_Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "button": {
+            "onPress": null,
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": {
+              "Type": "VariableInputAction",
+              "Variable": {
+                "TYPE": "number",
+                "Name": "ComNavSel",
+                "Number": 2.0,
+                "Text": "2",
+                "Expression": "if($=3,0,$+1)"
+              }
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 50,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt15",
+          "GUID": "15043d38-14db-4825-836e-35246230a3d2",
+          "Active": true,
+          "Name": "NAV - COM select",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "e1125526-fe11-46c6-bf1d-9f04ea36d530",
+              "Value": "(L:switch_458_73X, number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "77b506d6-3f63-485c-a39f-6a44c109e683",
+          "Active": true,
+          "Name": "Posicion Flaps",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "50",
+                "IfValue": "Flaps UP",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "150",
+                "IfValue": "Flaps  1",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "250",
+                "IfValue": "Flaps  2",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "350",
+                "IfValue": "Flaps  5",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "450",
+                "IfValue": "Flaps 10",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "550",
+                "IfValue": "Flaps 15",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "650",
+                "IfValue": "Flaps 25",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "750",
+                "IfValue": "Flaps 30",
+                "ElseValue": "Flaps 40",
+                "Active": true
+              }
+            ]
+          },
+          "RawValue": "700",
+          "Value": "Flaps 30"
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "21808 (>K:ROTOR_BRAKE)",
+              "PresetId": "d6768c74-1d47-488f-a84e-b5e156c6204b"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "21807 (>K:ROTOR_BRAKE)",
+              "PresetId": "08151406-0a29-4e1a-9971-f442fefdb235"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder1",
+          "GUID": "b2e7f0a3-288c-43dd-859e-70415a923405",
+          "Active": true,
+          "Name": "FLT ALT ALTITUD CABINA",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "22008 (>K:ROTOR_BRAKE)",
+              "PresetId": "450fb5f9-4778-42fe-b61c-b05f76d69b7b"
+            },
+            "onLeftFast": null,
+            "onRight": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "22007 (>K:ROTOR_BRAKE)",
+              "PresetId": "923bba67-a15b-4c31-9939-9f4391d44e5c"
+            },
+            "onRightFast": null
+          },
+          "DeviceType": "Encoder",
+          "DeviceName": "Encoder3",
+          "GUID": "18d79c49-a97e-4455-9de4-a5fe34ce6577",
+          "Active": true,
+          "Name": "FLT ALT ALTITUD CABINA",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "ComNavSel",
+              "Serial": null,
+              "Pin": null,
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Status": {
+            "Precondition": "not satisfied"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "486c0637-9906-4b78-8bc3-e04cfd0bed37",
+              "Value": "(A:PRESSURIZATION CABIN ALTITUDE,Feet)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0,
+            "String": null
+          },
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "1412b8bf-3634-4473-963d-cd42f208168b",
+          "Active": true,
+          "Name": "Nueva Configuración Output",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "-123.03717803955078",
+          "Value": "-123.03717803955078"
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "0 (L:switch_118_73X,number) - 50 div s0 \n:1 \nl0 0 > if{ 11801 (>K:ROTOR_BRAKE) l0 -- s0 g1 } \nl0 0 < if{ 11802 (>K:ROTOR_BRAKE) l0 ++ s0 g1 }",
+              "PresetId": "828eb670-6b67-44cc-981e-388aecfb2ba0"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt1",
+          "GUID": "8a46e7e3-0ba2-47da-ae55-02ef5064cc63",
+          "Active": true,
+          "Name": "APU OFF",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "50 (L:switch_118_73X,number) - 50 div s0 \n:1 \nl0 0 > if{ 11801 (>K:ROTOR_BRAKE) l0 -- s0 g1 } \nl0 0 < if{ 11802 (>K:ROTOR_BRAKE) l0 ++ s0 g1 }",
+              "PresetId": "65dd8119-0dbc-453b-92a3-8cc9a4b91a1e"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt2",
+          "GUID": "3baeb61c-265e-49bf-964e-f5e6d6c30d61",
+          "Active": true,
+          "Name": "APU ON",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "50 (L:switch_118_73X) == if{ 11801 (>K:ROTOR_BRAKE) }\n els{ 11801 (>K:ROTOR_BRAKE) 11801 (>K:ROTOR_BRAKE) }",
+              "PresetId": "b13ea2e1-cbb6-4c6c-a133-dbfecc646198"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt3",
+          "GUID": "0402b87b-3182-49fa-89fc-c05b6eefe0f3",
+          "Active": true,
+          "Name": "APU START",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "0 (L:switch_119_73X) - 10 div s0\n:1\nl0 0 > if{ 11907 (>K:ROTOR_BRAKE) l0 -- s0 g1 }\nl0 0 < if{ 11908 (>K:ROTOR_BRAKE) l0 ++ s0 g1 }",
+              "PresetId": "264b31dd-538f-436b-8c6f-c9562661f3eb"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt4",
+          "GUID": "3861f9a7-d529-4440-af7e-736ca1e41788",
+          "Active": true,
+          "Name": "ENGINE LEFT GRD",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "0 (L:switch_121_73X) - 10 div s0\n:1\nl0 0 > if{ 12107 (>K:ROTOR_BRAKE) l0 -- s0 g1 }\nl0 0 < if{ 12108 (>K:ROTOR_BRAKE) l0 ++ s0 g1 }",
+              "PresetId": "023e30f7-4ab1-4424-8661-f0d2e7c3b66b"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt5",
+          "GUID": "d6a50e1a-597a-4a1e-8fa8-595608a83707",
+          "Active": true,
+          "Name": "ENGINE RIGHT GRD",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "68902 (>K:ROTOR_BRAKE)",
+              "PresetId": "66a37419-0c5f-4f68-8335-57112f161602"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt7",
+          "GUID": "4a440a12-a44e-41ef-af75-120f3bb53aad",
+          "Active": true,
+          "Name": "ENGINE LEFT CUTOFF",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "68802 (>K:ROTOR_BRAKE)",
+              "PresetId": "7c56f01a-e13f-4d25-a6af-76caf9da6352"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt6",
+          "GUID": "48091e6d-03ee-42f3-9eb7-ab6723ee0bf1",
+          "Active": true,
+          "Name": "ENGINE RIGHT CUTOFF",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "2701 (>K:ROTOR_BRAKE)",
+              "PresetId": "60f327aa-42c1-405c-a807-5d98a4cd1cb8"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt9",
+          "GUID": "bfadec6d-5304-44a0-9687-eccd708eacb4",
+          "Active": true,
+          "Name": "GEN 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "2801 (>K:ROTOR_BRAKE)",
+              "PresetId": "5fb67843-41c2-4b97-82a0-020385d1eec0"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt10",
+          "GUID": "7aed3e5c-d84f-4c84-bd96-9bf860860001",
+          "Active": true,
+          "Name": "APUGEN 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "2901 (>K:ROTOR_BRAKE)",
+              "PresetId": "0cf0110d-ab18-46ba-9d38-e49c021dc4d7"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt11",
+          "GUID": "43a5196d-99b0-4212-8e86-30eec349b250",
+          "Active": true,
+          "Name": "APUGEN 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "3001 (>K:ROTOR_BRAKE)",
+              "PresetId": "db882576-2679-4496-9672-adda16c01819"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt12",
+          "GUID": "522ed82b-e051-4e0b-8f4d-c1028c005820",
+          "Active": true,
+          "Name": "GEN 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "16701 (>K:ROTOR_BRAKE)",
+              "PresetId": "5736f7b4-f0dd-46a8-8bb3-dc7bf49dd2e5"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt13",
+          "GUID": "8e0c3599-63be-49d6-a2a3-99b930d3d29d",
+          "Active": true,
+          "Name": "HYD ELEC 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "button": {
+            "onPress": {
+              "Type": "MSFS2020CustomInputAction",
+              "Command": "16801 (>K:ROTOR_BRAKE)",
+              "PresetId": "cc92c344-9f8b-4ef5-a3c5-ac817705bf77"
+            },
+            "onRelease": null,
+            "onLongRelease": null,
+            "onHold": null,
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "DeviceType": "Button",
+          "DeviceName": "Butt14",
+          "GUID": "06c91e4f-a0b3-474a-80ef-0ce2b850a589",
+          "Active": true,
+          "Name": "HYD ELEC 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MobiFlight Mega",
+            "Serial": "SN-E34-DB9"
+          },
+          "RawValue": "RELEASE",
+          "Value": " "
+        },
+        {
+          "DeviceType": "-",
+          "DeviceName": null,
+          "GUID": "73497699-058f-49cb-84b0-6b96dd29f626",
+          "Active": true,
+          "Name": "Nueva Configuración Input",
+          "Type": "InputConfigItem",
+          "Controller": null
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.9"
+}

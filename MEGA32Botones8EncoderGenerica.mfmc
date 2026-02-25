@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ModuleType>MobiFlight Mega</ModuleType>
+  <ModuleName>MobiFlight Mega</ModuleName>
+  <PowerSavingTime>600</PowerSavingTime>
+  <Button Name="Butt1" Pin="2" />
+  <Button Name="Butt2" Pin="3" />
+  <Button Name="Butt3" Pin="4" />
+  <Button Name="Butt4" Pin="5" />
+  <Button Name="Butt5" Pin="6" />
+  <Button Name="Butt6" Pin="7" />
+  <Button Name="Butt7" Pin="8" />
+  <Button Name="Butt8" Pin="9" />
+  <Button Name="Butt9" Pin="10" />
+  <Button Name="Butt10" Pin="11" />
+  <Button Name="Butt11" Pin="12" />
+  <Button Name="Butt12" Pin="13" />
+  <Button Name="Butt13" Pin="14" />
+  <Button Name="Butt14" Pin="15" />
+  <Button Name="Butt15" Pin="16" />
+  <Button Name="Butt16" Pin="17" />
+  <Button Name="Butt17" Pin="18" />
+  <Button Name="Butt18" Pin="19" />
+  <Button Name="Butt19" Pin="50" />
+  <Button Name="Butt20" Pin="51" />
+  <Button Name="Butt21" Pin="22" />
+  <Button Name="Butt22" Pin="23" />
+  <Button Name="Butt23" Pin="24" />
+  <Button Name="Butt24" Pin="25" />
+  <Button Name="Butt25" Pin="26" />
+  <Button Name="Butt26" Pin="27" />
+  <Button Name="Butt27" Pin="28" />
+  <Button Name="Butt28" Pin="29" />
+  <Button Name="Butt29" Pin="30" />
+  <Button Name="Butt30" Pin="31" />
+  <Button Name="Butt31" Pin="32" />
+  <Button Name="Butt32" Pin="33" />
+  <Encoder Name="Encoder1" PinLeft="35" PinRight="34" EncoderType="0" />
+  <Encoder Name="Encoder2" PinLeft="36" PinRight="37" EncoderType="0" />
+  <Encoder Name="Encoder3" PinLeft="39" PinRight="38" EncoderType="0" />
+  <Encoder Name="Encoder4" PinLeft="40" PinRight="41" EncoderType="0" />
+  <Encoder Name="Encoder5" PinLeft="43" PinRight="42" EncoderType="0" />
+  <Encoder Name="Encoder6" PinLeft="44" PinRight="45" EncoderType="0" />
+  <Encoder Name="Encoder7" PinLeft="46" PinRight="47" EncoderType="0" />
+  <Encoder Name="Encoder8" PinLeft="48" PinRight="49" EncoderType="0" />
+  <LcdDisplay Name="LcdDisplay_1" Address="39" Cols="20" Lines="4" />
+  <LcdDisplay Name="LcdDisplay_2" Address="35" Cols="20" Lines="4" />
+</Config>
